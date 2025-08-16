@@ -1,0 +1,5 @@
+{
+  "name": "Copy of Airport Opportunity Scorecard",
+  "description": "A dynamic KPI ingestion and scoring framework to evaluate global airport investment opportunities using simulated data from the Gemini API.",
+  "requestFramePermissions": []
+}
